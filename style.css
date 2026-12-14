@@ -1,0 +1,15 @@
+*{box-sizing:border-box}
+body{margin:0;padding:24px 16px;font:16px/1.5 "Bricolage Grotesque",system-ui,sans-serif;background:#14213d;color:#fff;text-align:center}
+body.gunduz{background:#bfe3f5;color:#14213d}
+h1{font-size:clamp(44px,10vw,96px);font-weight:800;line-height:1;margin:0}
+form,nav{display:flex;flex-wrap:wrap;gap:8px;justify-content:center;margin-top:12px}
+input,button{font:inherit;padding:8px 14px;border:2px solid currentColor;border-radius:6px}
+input{background:#fff;color:#14213d}
+button{background:transparent;color:inherit;cursor:pointer}
+form button{background:#ffd166;border-color:#ffd166;color:#14213d;font-weight:800}
+#zaman{display:flex;gap:12px;align-items:center;max-width:700px;margin:16px auto 0;flex-wrap:wrap;justify-content:center}
+#surgu{flex:1;min-width:180px}
+#sahne{height:70vh;min-height:360px;border-radius:12px;overflow:hidden}
+#sahne canvas{display:block;cursor:grab;touch-action:none}
+aside{position:sticky;bottom:8px;margin:8px auto;max-width:520px;padding:12px;border-radius:8px;background:#fff;color:#14213d}
+aside a{color:inherit;font-weight:800}
